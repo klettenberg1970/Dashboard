@@ -1,0 +1,1342 @@
+{
+  "ordner": [
+    {
+      "name": "InBox",
+      "id": "1Z7BVvKWGq6YQ5auYnF_puKhGRjC5pd9G",
+      "inhalt": {
+        "ordner": [],
+        "dateien": [
+          {
+            "mimeType": "text/markdown",
+            "id": "1jO5jLEaV2km_lK2H62CZkPxPjBDFn2bw",
+            "name": "LLM Wiki.md"
+          },
+          {
+            "mimeType": "text/markdown",
+            "id": "131lwygfd0c26YQ9HlTO_ZNZBKPAQt5FU",
+            "name": "Test.md"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Finanzen",
+      "id": "1AT5HewKbCqkGsjf4qPERN8kh4jTgjPZt",
+      "inhalt": {
+        "ordner": [
+          {
+            "name": ".agents",
+            "id": "1QcDFUVmaTbrV8DknAx93_Jg0o18pn6Ok",
+            "inhalt": {
+              "ordner": [
+                {
+                  "name": "skills",
+                  "id": "1LEdMycHiIO82NTKUsOi2wekl8DK4n5pJ",
+                  "inhalt": {
+                    "ordner": [
+                      {
+                        "name": "ingest",
+                        "id": "14JnASOYKlRNX6okDJqVM2xJERcSF1R-0",
+                        "inhalt": {
+                          "ordner": [],
+                          "dateien": [
+                            {
+                              "mimeType": "text/markdown",
+                              "id": "1Zw0DSJDn0wBdbSMXKiyBIsdEudivGp4G",
+                              "name": "SKILL.md"
+                            }
+                          ]
+                        }
+                      }
+                    ],
+                    "dateien": []
+                  }
+                }
+              ],
+              "dateien": []
+            }
+          },
+          {
+            "name": "wiki",
+            "id": "12WhMn6DlUrJc_vtuXwa_YwereVG74Mq4",
+            "inhalt": {
+              "ordner": [],
+              "dateien": [
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1dOXXgOi4o5U6QhbcrY8QV4mky9i31uQj",
+                  "name": "vermoegen-und-portfolio.md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "10xyZachgiUnm3XfCrBGnEqK_3iwR-BCq",
+                  "name": "bhw-darlehen.md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "19yzHSb-pU3pNaPj36cJZZZJlmkq-IAB2",
+                  "name": "index.md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1KTWdQEZ-sWByH5jsJymmvYKIpfB4-nFr",
+                  "name": "altersvorsorgedepot.md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1yaOK5BDpiZM2oZXt_sS5VHg6bVMmjmh9",
+                  "name": "freistellungsauftraege.md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1HXfYqTpOkX1nIfoTgxU8QGOhGYIbEds3",
+                  "name": "vorabpauschale.md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1o7sLAiOYZ4FODoBeIEdsv3oIPEH6jvmT",
+                  "name": "portfoliotheorie-und-anlageklassen.md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1KiwoISziRr0L1DLlX1GajaUsR2zKyEXo",
+                  "name": "umschichtung-und-sparplan.md"
+                }
+              ]
+            }
+          },
+          {
+            "name": "raw",
+            "id": "1lHcQn48dhcNV8fu0LcZiS8-H6BxUSuHC",
+            "inhalt": {
+              "ordner": [
+                {
+                  "name": "sonstige-quellen",
+                  "id": "1VN7aZlSle2X8m9EFunhSI8vTLi2tL2Km",
+                  "inhalt": {
+                    "ordner": [],
+                    "dateien": []
+                  }
+                },
+                {
+                  "name": "steuer",
+                  "id": "1ML2ECQQEmyDUqnSCCfk7JTWLeEwKAU7e",
+                  "inhalt": {
+                    "ordner": [],
+                    "dateien": [
+                      {
+                        "mimeType": "text/markdown",
+                        "id": "1o5Bs_xTWVeolGVU-bEOtQvpyLWQuEvDV",
+                        "name": "Freistellungsaufträge.md"
+                      },
+                      {
+                        "mimeType": "text/markdown",
+                        "id": "1z_AwAbzGQYJqN2X_QsYtdNS_f59-oFf5",
+                        "name": "Vorabpauschale Was sie ist und wie du sie berechnest.md"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "name": "konto",
+                  "id": "1EMImTNIEguyAICnoClj7yZEFc0q9fZWJ",
+                  "inhalt": {
+                    "ordner": [],
+                    "dateien": []
+                  }
+                },
+                {
+                  "name": "theorie",
+                  "id": "13Jy2-NmLAmb2aM3God4oLAa6S60dWb4n",
+                  "inhalt": {
+                    "ordner": [],
+                    "dateien": [
+                      {
+                        "mimeType": "text/markdown",
+                        "id": "1ZjFNVyfU5gAiqqXBZ_jiEhPQAJjNvdTh",
+                        "name": "Kapitalanlagen.md"
+                      },
+                      {
+                        "mimeType": "text/markdown",
+                        "id": "11Ppf2c8RaQD5b8mJtcwgQT_6x9-ocQUO",
+                        "name": "Portfoliotheorie.md"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "name": "informationen",
+                  "id": "1jMFDSRf0wMfztNk782NtdzzgQdBJ7A66",
+                  "inhalt": {
+                    "ordner": [],
+                    "dateien": [
+                      {
+                        "mimeType": "text/markdown",
+                        "id": "10CZ3SmGwuhcAMcEDB57MqNwR7mREBEgA",
+                        "name": "altersvorsorge-trade-republic.md"
+                      },
+                      {
+                        "mimeType": "text/markdown",
+                        "id": "1JzJTbcIUWm2nZOfr0zuhMmnc7QpTlI90",
+                        "name": "Altersvorsorgedepot Förderungen, ETFs & Riester-Wechsel.md"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "name": "bhw",
+                  "id": "1uNt0sKCxcNiiACXpj4ySKZJQIhhY1-_H",
+                  "inhalt": {
+                    "ordner": [],
+                    "dateien": [
+                      {
+                        "mimeType": "text/markdown",
+                        "id": "1F1d0DZw_cqDOB3anFKz3SUnNiosCrX1S",
+                        "name": "Stand_Dezember2026.md"
+                      },
+                      {
+                        "mimeType": "application/vnd.google-apps.document",
+                        "id": "1XWRgYrWPAGCBAyR2reeUJBpaGoAniewx1uzdEQt0Re0",
+                        "name": "BHW-Überlegungen.md"
+                      },
+                      {
+                        "mimeType": "text/markdown",
+                        "id": "1rpm1oNyafgwh7IK3MnQA12-ol3-0D-9l",
+                        "name": "BHW-Überlegungen.md"
+                      },
+                      {
+                        "mimeType": "text/markdown",
+                        "id": "1IiwD9gCsIiLbtTQimMMeq8QbKXf9fusP",
+                        "name": "BHW-Zusammenfassung.md"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "name": "portfolio",
+                  "id": "1uqVjjpnG-Xk1mzeGio7ERGy54gU-4w49",
+                  "inhalt": {
+                    "ordner": [],
+                    "dateien": [
+                      {
+                        "mimeType": "text/markdown",
+                        "id": "1K9UD5Zt0FRnf88elxEvgCiYWJ0Rssazf",
+                        "name": "Verteilung_12.2026.md"
+                      },
+                      {
+                        "mimeType": "text/markdown",
+                        "id": "1ET_qG2pf44P-rmXTcimEMRQUoSOxKJtB",
+                        "name": "portfolio-informationen-13.12.2026.md"
+                      },
+                      {
+                        "mimeType": "text/markdown",
+                        "id": "1tWfe3xsZUcmjnzO0IwE1GHZCdTQvOOMo",
+                        "name": "anonymes-portfolio-datenblatt.md"
+                      },
+                      {
+                        "mimeType": "text/markdown",
+                        "id": "1cX1gz2ow8mWET--_7J0d3GFReF4uyep4",
+                        "name": "Portfolio.md"
+                      },
+                      {
+                        "mimeType": "text/markdown",
+                        "id": "1RTKmxg5N69JsnfuzgFEbypYEMih9qNVu",
+                        "name": "Vorschlag Notebook.md"
+                      }
+                    ]
+                  }
+                }
+              ],
+              "dateien": []
+            }
+          }
+        ],
+        "dateien": [
+          {
+            "mimeType": "text/markdown",
+            "id": "1_WdAkDAoV3OoNkJcaLp_nSq_GEh_9VkK",
+            "name": "log.md"
+          },
+          {
+            "mimeType": "text/markdown",
+            "id": "1rCg8ThdZIIFXkX5IBRqWOLv9zJtm2BOM",
+            "name": "AGENTS.md"
+          },
+          {
+            "mimeType": "text/markdown",
+            "id": "1m8RsD1gmOylJViFvGXxMU5w9ZAG7sos6",
+            "name": "CLAUDE.md"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Clippings",
+      "id": "1UgyYFkFPk-bt1vqlNUGRInoEH7q0Bl7P",
+      "inhalt": {
+        "ordner": [],
+        "dateien": [
+          {
+            "mimeType": "text/markdown",
+            "id": "1uCxi4mkVVOJmYaVx-4AEwIGKqDnwxlGd",
+            "name": "Apps Script.md"
+          },
+          {
+            "mimeType": "text/markdown",
+            "id": "1NtXYWuPhVU0WTX5RZfVH7r0stUJmFsvy",
+            "name": "JavaScript-Tutorial Snake — workshops-documentation  Dokumentation.md"
+          },
+          {
+            "mimeType": "text/markdown",
+            "id": "1QqO7f2uKjzo7Io6Y0E2ACztDCk95v2cU",
+            "name": "JavaScript Date Fünf Fallen und wie Temporal sie löst.md"
+          },
+          {
+            "mimeType": "text/markdown",
+            "id": "1RNxG4IwAbDRKXGL0qGenYEIN_EINCQy0",
+            "name": "Einführung in Obsidian Web Clipper.md"
+          }
+        ]
+      }
+    },
+    {
+      "name": "IMB",
+      "id": "1MRBJd2cq8FDv7C1-0heZnCyG9MRrhVK5",
+      "inhalt": {
+        "ordner": [
+          {
+            "name": "Moodle",
+            "id": "1HyO3Fme6ik0u5tj06SSKzX08uw0r__67",
+            "inhalt": {
+              "ordner": [],
+              "dateien": [
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1vm0WkVLypy04nCmx-CTQlao0FgrO4zYu",
+                  "name": "Beispiel.md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1kzHHcRPBB-X5EE3Nq7y27-wNtW7TBaqw",
+                  "name": "Usecase.md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1I8lqlByLNRx5uDhmVxho6TMakjp1fwa7",
+                  "name": "Anmeldung.md"
+                }
+              ]
+            }
+          },
+          {
+            "name": "LID",
+            "id": "1CVnyV3xmF6bA7WMvpPMwo5SohJx9y-YQ",
+            "inhalt": {
+              "ordner": [],
+              "dateien": [
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1OL4ucHW6lJhUzzO0onkgGC_l2tDsBEnd",
+                  "name": "Deutsche Geschichte seit 1945.md"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Grammatik",
+            "id": "1hVg43cOYmKtgHT9GbdReQfL3wJeiBQ6K",
+            "inhalt": {
+              "ordner": [],
+              "dateien": [
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1LVWyLXSufvgymSMEa-tAsbBjYBjQNT5c",
+                  "name": "Verbkonjugation_schwache Verben.md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1urnxGJd6gdMkNVhrx6swtdNgbErcR4fM",
+                  "name": "Verben_mit_Akkusativ_A1-1.md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1zhmlbOxzWGA6u1oRiLgK6mq6mARwV_GR",
+                  "name": "Nebensaetze_indem.md"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Verwaltung",
+            "id": "1wYRy-xJQpvr39COOmUcKfUv6CCtZKvG7",
+            "inhalt": {
+              "ordner": [],
+              "dateien": [
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1rihAcXnM2BDAqaLuOp0qb5E3Qv7RSNWP",
+                  "name": "Integrationskurse.md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1fj1U-8VcerAi7rFS8_su_TlXmup12xfP",
+                  "name": "Aktuelle Rundschreiben für Träger der Berufssprachkurse 2026.md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1S1LbkVlDvkW42xWJ_7-OA-A_Ddbt-1ON",
+                  "name": "Datenschutz-KI.md"
+                }
+              ]
+            }
+          },
+          {
+            "name": "DTB",
+            "id": "1uoqspUUB4MbOZKFKvkcvDreuj2InT3Tm",
+            "inhalt": {
+              "ordner": [],
+              "dateien": [
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1M0KBg9Q5ruJvIXoezP4DimQzNYcFPcuB",
+                  "name": "Prüfungsablauf.md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1GgfT4F8k-m_0Q_22thOsxS_BmjTWEYhi",
+                  "name": "Technik-Check.md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "17LuM0WHGIs_Lgh92pj0goGf65Poi94uC",
+                  "name": "Digital B2.md"
+                }
+              ]
+            }
+          },
+          {
+            "name": "DTZ",
+            "id": "15g7xYcHKLnC297PuWOCMihVBnk_4F11c",
+            "inhalt": {
+              "ordner": [],
+              "dateien": []
+            }
+          }
+        ],
+        "dateien": [
+          {
+            "mimeType": "text/markdown",
+            "id": "1iligVxE1Q_bMq1Gl_pdOnt5b9RY6O0s1",
+            "name": "Prüfungsergebnisse.md"
+          }
+        ]
+      }
+    },
+    {
+      "name": "KI",
+      "id": "1q7PbIQEwtqqEl7KtwkKQHiQ2VFQi5B1E",
+      "inhalt": {
+        "ordner": [
+          {
+            "name": "Anbieter",
+            "id": "1jmG6c0H0CXVG9qkAOj4vvZ6TbTNuSd9m",
+            "inhalt": {
+              "ordner": [],
+              "dateien": [
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1U80q5iQOWgVnn49b8chCKCfGK-0YcaO5",
+                  "name": "gpt-oss.md"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Lokale KI",
+            "id": "12GFCxEAjeuLaP2slXPxlERFEGAGNNdgk",
+            "inhalt": {
+              "ordner": [],
+              "dateien": [
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1ui5F66T_zBxSerI2wTgBohyvTFYGwxGl",
+                  "name": "Grafikkarten-Speicher.md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1-FKzQkYAQs41SC64FnHM44wZU-utG9Yx",
+                  "name": "Installation.md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1sRX46jovi-HLMOPWUToymWUiMmf9b-gS",
+                  "name": "Hardware.md"
+                }
+              ]
+            }
+          },
+          {
+            "name": "MCP",
+            "id": "1NZRz4bS3alEWkdykBOTeYMLHqVAVhQHr",
+            "inhalt": {
+              "ordner": [],
+              "dateien": [
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1RtRCIcBcT4B4iUvpUFetIlnuWBPdzF7C",
+                  "name": "WebMCP erklärt Wie Chrome Websites zu MCP-Tools macht.md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1tSM1GgwlnLavq7OuHXPZnwfeIsJ2WAjk",
+                  "name": "Notebook mcp.md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1QEdu4RBN6qsBuveXH1Tp5nCh2sdtw8FZ",
+                  "name": "MCP-Sonstige-Tools.md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1jtChefZUvSzxFPWU3sLCf39IXt24L9jc",
+                  "name": "MCP-Nodeserver-Dokumentation.md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1xyQIkjg_CIVv3Tr6TyMTOSDxThgQYYct",
+                  "name": "MCP-Allgemein.md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1kf5sRMI_3fgz671SFw7UHxA7JwmqN30D",
+                  "name": "Copilot-MCP-Tools.md"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Antigravity",
+            "id": "1N8g1sU93ijty6MB1yPOBQsw8MJ9keqtE",
+            "inhalt": {
+              "ordner": [],
+              "dateien": [
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1ji7XMNLKmLmXnkxd7iXDUO7fYdwl3lCB",
+                  "name": "Antigravity-Erweiterung (VSC).md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1omWimEmtMWnBkZ_9Y6Q19wilcBVFolm3",
+                  "name": "AGENTS.md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1fgG9hAjjdor5u3YJRKA_qtaUZ7FoeKPP",
+                  "name": "Antigravity-Befehle.md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1iHIXsYOGoCtuMgmcscFQzBRYBflxnUZ8",
+                  "name": "Antigravity-Installation.md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1VF2c7SMengqsvywqPg4-2cB11XpUqK0X",
+                  "name": "Antigravity-aktueller Stand.md"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Prompts",
+            "id": "1f5EhkpanqfYgB4hdKn_LlEv7pHyfqTfn",
+            "inhalt": {
+              "ordner": [],
+              "dateien": [
+                {
+                  "mimeType": "text/markdown",
+                  "id": "17CO15lwydfWvwaDKsX8-oy6MGstFw2LV",
+                  "name": "mcp-anfrage.md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1fKq1_5VqOXQQ8qP13ylpD3wv5Ux3HLHn",
+                  "name": "chatgpt-secret-codes.md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1JshThnvzFkm2deM_Eo-ld9XnqsxhRGbO",
+                  "name": "LLM-Prompts.md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1_gFdD8aR7zPy3TlFph8uzljgkheVNK6O",
+                  "name": "GoogleAI-Wetter.md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1O49WgjFYVrWPax6sYilApRXi_3tzBhdl",
+                  "name": "Unterricht-pdf-SKILL.md"
+                }
+              ]
+            }
+          }
+        ],
+        "dateien": []
+      }
+    },
+    {
+      "name": "Phoenix",
+      "id": "1EYlOtQaUjHMA24qILehwxZ3xdxEETojA",
+      "inhalt": {
+        "ordner": [
+          {
+            "name": "wiki",
+            "id": "1ap6F08H3T1w0MufoY8vDvWn3IGf877-d",
+            "inhalt": {
+              "ordner": [
+                {
+                  "name": "fortbildungen",
+                  "id": "1aGsORmEFGPKLTFvYCnCE2p7OSYaMXqG0",
+                  "inhalt": {
+                    "ordner": [],
+                    "dateien": []
+                  }
+                },
+                {
+                  "name": "bewerbungen",
+                  "id": "1cNw8SSQOVvOsKnXDiUDBm3Fta3J-gGcu",
+                  "inhalt": {
+                    "ordner": [],
+                    "dateien": []
+                  }
+                },
+                {
+                  "name": "optionen",
+                  "id": "1FnpW8PROGGhtZqaQtGk1PKilbXrFI8Fw",
+                  "inhalt": {
+                    "ordner": [],
+                    "dateien": [
+                      {
+                        "mimeType": "text/markdown",
+                        "id": "14wba57RLNDfFJdTGCYYIUAzmROithLgG",
+                        "name": "selbststaendigkeit-daf-daz.md"
+                      },
+                      {
+                        "mimeType": "text/markdown",
+                        "id": "1_Ga5DZ1kVlp4cncRkTxo9srtMU3qTUIe",
+                        "name": "bamf-marktlage-2026.md"
+                      },
+                      {
+                        "mimeType": "text/markdown",
+                        "id": "1lX2xz7EPjyG1ew5G1vKSzrgGUvmIiQhB",
+                        "name": "corporate-integration-und-erwachsenenbildung.md"
+                      },
+                      {
+                        "mimeType": "text/markdown",
+                        "id": "1weEBWm9zH1yujFSmTYaMugo4rJMNdLhx",
+                        "name": "oeffentlicher-sektor-und-schuldienst.md"
+                      },
+                      {
+                        "mimeType": "text/markdown",
+                        "id": "1b4ZIgTHcDcHvpqJmliHFJmYa9eGD6JlK",
+                        "name": "edtech-und-instructional-design.md"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "name": "profil",
+                  "id": "1vVGYMPj8Dty4nwSm7VlQmYGw1WPoSumw",
+                  "inhalt": {
+                    "ordner": [],
+                    "dateien": [
+                      {
+                        "mimeType": "text/markdown",
+                        "id": "1jXr1XDdPLvQwzxW91493XL-QiGGeOO5f",
+                        "name": "kompetenzprofil.md"
+                      },
+                      {
+                        "mimeType": "text/markdown",
+                        "id": "1hDYYaerFsglPJt-3FEY25BdFWoXAiCuB",
+                        "name": "lebenslauf-reframing.md"
+                      }
+                    ]
+                  }
+                }
+              ],
+              "dateien": [
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1EtuXN8pjrN1aMh3CA0vT14EcAZ9_9Xve",
+                  "name": "index.md"
+                }
+              ]
+            }
+          },
+          {
+            "name": "raw",
+            "id": "1cgA93g-veLT_OFAB_jX4bE-I8dmAuYyl",
+            "inhalt": {
+              "ordner": [
+                {
+                  "name": "Überlegungen",
+                  "id": "1RWo5BKeVrS3ssiC-1eh4et5bL68L6CJ3",
+                  "inhalt": {
+                    "ordner": [],
+                    "dateien": [
+                      {
+                        "mimeType": "text/markdown",
+                        "id": "1Q8KvfZiKEcEoBFn_aEPerp90D4x_HGrP",
+                        "name": "EdTech.md"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "name": "notizen",
+                  "id": "1Pwta9KeJjlVvLjZh7O1Gex6FzqbuiEJs",
+                  "inhalt": {
+                    "ordner": [],
+                    "dateien": [
+                      {
+                        "mimeType": "text/markdown",
+                        "id": "1137k6veutV6zyC6GWU32uahspmWgip77",
+                        "name": "Ergänzungen.md"
+                      },
+                      {
+                        "mimeType": "text/markdown",
+                        "id": "1tNSzdaXwTVWJel8vqSCVgGC6U_3hsH6Z",
+                        "name": "Bezahlung von Lehrkräften in Integrationssprachkursen.md"
+                      },
+                      {
+                        "mimeType": "text/markdown",
+                        "id": "1QEdefIZ5bC-MKYaaDjMCGkxsGcMYBPgh",
+                        "name": "selbststaendigkeit_deutschlehrer.md"
+                      },
+                      {
+                        "mimeType": "text/markdown",
+                        "id": "1EQuliilN84AONaObtwuPOL58jQhdWlfR",
+                        "name": "aktuelle-Lage.md"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "name": "stellenanzeigen",
+                  "id": "1UPbqXzIf35xID419S98QX7Z1dKR99Edt",
+                  "inhalt": {
+                    "ordner": [],
+                    "dateien": []
+                  }
+                },
+                {
+                  "name": "lebenslauf",
+                  "id": "19z2X_RVcICuGT_R3s1TnaAHFwzGXmKCI",
+                  "inhalt": {
+                    "ordner": [],
+                    "dateien": [
+                      {
+                        "mimeType": "text/markdown",
+                        "id": "1lF2_AZIuC2usBU8HoOT8PGqlhVtJAREF",
+                        "name": "Lebenslauf Stefan Basten.md"
+                      },
+                      {
+                        "mimeType": "text/markdown",
+                        "id": "1WHgniFSGupiaYTVe5b5E1NlEOuLVJyvx",
+                        "name": "Beispiels-Sätze.md"
+                      },
+                      {
+                        "mimeType": "text/markdown",
+                        "id": "1vhlQ26j20QhOP9ah9OUjdmICKENOi1Xu",
+                        "name": "Lebenslauf-Einschätzung.md"
+                      }
+                    ]
+                  }
+                }
+              ],
+              "dateien": []
+            }
+          }
+        ],
+        "dateien": [
+          {
+            "mimeType": "text/markdown",
+            "id": "1rRadiFBp0AQA5DBiiA77Tjvp-KG9EiYy",
+            "name": "AGENTS.md"
+          },
+          {
+            "mimeType": "text/markdown",
+            "id": "1HqT33ElBd-wvT6zuOAf0Ee_sjhnuxCTV",
+            "name": "log.md"
+          },
+          {
+            "mimeType": "text/markdown",
+            "id": "1g5sIOZl96EVMsQVrOScswXRKJDxn8dDy",
+            "name": "CLAUDE.md"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Sonstiges",
+      "id": "1f8qd4vqUMaLuMdAojwggccVV9qrmT8Gy",
+      "inhalt": {
+        "ordner": [
+          {
+            "name": "Links",
+            "id": "1LCSo7hJFHg7MjFEvrbaA2oUpZwemvNqS",
+            "inhalt": {
+              "ordner": [],
+              "dateien": [
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1Hy7BlW81IaEi1baXFn5KqhZIkGM12FX6",
+                  "name": "Links.md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1pEmZ0zCLtSsl6NrAih-rbGXVmpsNx3j1",
+                  "name": "ki-websites.md"
+                }
+              ]
+            }
+          }
+        ],
+        "dateien": [
+          {
+            "mimeType": "text/markdown",
+            "id": "1n9WGwhS9uXBG4edVmAWXBBpChc8IiZCd",
+            "name": "Code Erklärung 15.10.2026.md"
+          },
+          {
+            "mimeType": "text/markdown",
+            "id": "1WnvyH4Eo32JQIwETx5xJ4YkKvIk3oQ8Z",
+            "name": "Pünktlichkeit.md"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Programmieren",
+      "id": "1iHCQ1B5jGVQSeMCIvIrnmtC4pcpE26EE",
+      "inhalt": {
+        "ordner": [
+          {
+            "name": "Code_Erklärungen",
+            "id": "1b1yv4AqGWkmMZH8JruW88y6wrGfgrcoC",
+            "inhalt": {
+              "ordner": [],
+              "dateien": [
+                {
+                  "mimeType": "text/markdown",
+                  "id": "186_JAWaU2IwP81H6j4UOX4u9qF4OLbcf",
+                  "name": "16.12.2026.md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1k8GSqsEKoa23sCEaBeYCgK9gtG99hziT",
+                  "name": "06.12.2026.md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1lvxicYLU3qsV-is23fqxGH0zerye361y",
+                  "name": "20.11 2026.md"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Python",
+            "id": "1o9BMSw-cpH527zFroMm2S8ReZVD7jWbn",
+            "inhalt": {
+              "ordner": [],
+              "dateien": [
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1AcixW2TQabBGmb4cr_Vx13jSfk_HeRsr",
+                  "name": "python-excel.md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1TodW0mqZiWE5hgQS-utqwflRY4TNOGvv",
+                  "name": "venv.md"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Ubuntu",
+            "id": "1V1L9OZ1krhlkh7z_VlO4-TMgrSJ9c6nP",
+            "inhalt": {
+              "ordner": [],
+              "dateien": [
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1q-kfQYyUrfDYjoL1iVvouwWuITNTD74R",
+                  "name": "ls-Befehl Hilfe (Deutsch).md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1yGHhxgxTVcfwpK7CY_9m1WkjrVxzCdp0",
+                  "name": "WSL-und-code-Befehl.md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1lH4Vb0w30iWY6Dei8kwDgSKGp-EcF5yD",
+                  "name": "Linux-Powershell.md"
+                }
+              ]
+            }
+          },
+          {
+            "name": "SVG",
+            "id": "11S-Z9Tek4rUaCPhY5mdLvMFRDg0BvxHg",
+            "inhalt": {
+              "ordner": [],
+              "dateien": [
+                {
+                  "mimeType": "text/markdown",
+                  "id": "17H3HTA85JGlI2EcK6CyaGHqNh-qiAiPE",
+                  "name": "Home-Icon.md"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Markdown",
+            "id": "1GQQ5zWDn5ix6sCE3rfuuDzX1SV-g2rjG",
+            "inhalt": {
+              "ordner": [],
+              "dateien": [
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1GY29xnjrJwZFsWVxWvfoE8IVMrVPMrTz",
+                  "name": "Anydoc.md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1LqCTjKeMUgql6dVxkeAu53F38WiFL3bH",
+                  "name": "MD-Formatierung.md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1JYgaJHlrmmn103WQmCuE6NU2394LglRK",
+                  "name": "MarkedJS.md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1GWisnZ_rxxddXWeemidR_1gTKo2K2oqR",
+                  "name": "markdown-referenz.md"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Google Cloud",
+            "id": "1RMoFadh_osywkNVOFOBSxSgXHFmqE22T",
+            "inhalt": {
+              "ordner": [],
+              "dateien": [
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1EnwCsiQvFmcnG0VGPvVzDZiV07xdFWkr",
+                  "name": "GoogleCloud Probleme.md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1GKN6dbiwoxy4sAtPC5p7Vq4QRBUudCbc",
+                  "name": "Oauth2_NodeServer.md"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Tools",
+            "id": "1Ccp_zW05Z95-A0Zur8vdRVC6RcoNMfAe",
+            "inhalt": {
+              "ordner": [],
+              "dateien": [
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1mprQJSi4I0O0EeNq0mWfN3fSSETOunYH",
+                  "name": "Powershell.md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "10tB-ZFB9FnUKOjoUEOFj2FmhsPNdvhHf",
+                  "name": "curl.md"
+                }
+              ]
+            }
+          },
+          {
+            "name": "CSS",
+            "id": "1qYnEQjt_j5IhiQE5eZtqvlKPaOyYkRqG",
+            "inhalt": {
+              "ordner": [],
+              "dateien": [
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1GgjL52MedGE9TgLF95X1DXXKaLv5ksi9",
+                  "name": "linear-gradient.md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1l6JH2BxZry7b_XFKZYVWXvQOWaKr_2zH",
+                  "name": "CSS-Spezifität.md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1l0jEDQrdIll04bPYbFtXKkMThHw47PGN",
+                  "name": "Transform.md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1FT32SfJUKPXJfcL6f6MTzQK8ZyTWGnnm",
+                  "name": "BoxShadow.md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1DJ2_-P1GUVrtK5bgwYp3pnnaH2V6WSz9",
+                  "name": "NavCss.md"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Github",
+            "id": "1ukAXk4eSwQuEe5OKLX2RRPLcAvlpEhKS",
+            "inhalt": {
+              "ordner": [],
+              "dateien": [
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1gPHipUQ1vV56c83YTjo-Nx4lDcpzYpC9",
+                  "name": "Pull Request.md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1n_y3NiJwphkZkJ-iFofyeFhWwt8L_spr",
+                  "name": "Github-Token.md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "17Q2teCAh6qUzNriOuty7wWoR37Lr7zV5",
+                  "name": "Github-Actions.md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1zmucmo90KrpwnVWdnoY3_-NUAUzxy43w",
+                  "name": "GithubPages.md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1bkF5eOK31i1PHDjt5YSy36sZpCbLS4vF",
+                  "name": "git.md"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Docker",
+            "id": "1kBp57DGzGAj3oEwxrnX-KtOwrlqe66WE",
+            "inhalt": {
+              "ordner": [],
+              "dateien": [
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1TgDBVdT-Engl214Pm9iFpn0qqjW6c1Ja",
+                  "name": "Docker-Nginx.md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "18e-Jz2nvY4YEOmbQWVVP-YB0uYaNuCwV",
+                  "name": "Docker-Einstieg.md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1haIm2zIcHtEKKYMArIFrFO8R6wV5xplt",
+                  "name": "DockerHub.md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "11diEH-e6d8e7vs2-KBu5W_DmiG7AjbGo",
+                  "name": "Terminal.md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1Zo5CIvVtXyCGRefGbdh7MoFApTw24ugr",
+                  "name": "Docker-Befehle.md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1a5f7mgwKO0tMC86-XDlcaopouyc7mkeH",
+                  "name": "Docker-Compose.md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1vvbOgIDWWlckWa4mhRK3GOozP7X0NZRZ",
+                  "name": "Docker-Zusammenfassung.md"
+                }
+              ]
+            }
+          },
+          {
+            "name": "EigeneProjekte",
+            "id": "19QQu59Ki5QKas-FF3EB2Ac1o1g8Sho1V",
+            "inhalt": {
+              "ordner": [
+                {
+                  "name": "Budget",
+                  "id": "1m4viq6bd9kYWPK801KIJfNpDmMjvc9g7",
+                  "inhalt": {
+                    "ordner": [],
+                    "dateien": [
+                      {
+                        "mimeType": "text/markdown",
+                        "id": "1mnXEpXOimy5OiOvtJ-kLknzvqhPwo8Mh",
+                        "name": "Budget-Mongo.md"
+                      },
+                      {
+                        "mimeType": "text/markdown",
+                        "id": "1MvzituWuPQmZLsUmp1vrDkUwdpOPCXYl",
+                        "name": "Budget-Dashboard.md"
+                      }
+                    ]
+                  }
+                }
+              ],
+              "dateien": [
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1XxheD7T67TYCo4hAmhs2AXH2NAcd1u8C",
+                  "name": "Claude-Anweisungen.md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1U-Il6C8Ob0h14qu3aropoB3yhWNsWADR",
+                  "name": "GithubPages-React.md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1FqMyjytQ8QjBbQyNcJ4oALmk4iPryzMq",
+                  "name": "Dashboard Deutschland API.md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1mMyq1MaDkmT8zhvM_8MoDgY4LqQFr5jE",
+                  "name": "NodeServer.md"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Frontend",
+            "id": "1I6Yg4eWy90PWExjJCsct0_SXw2yt2UmC",
+            "inhalt": {
+              "ordner": [],
+              "dateien": [
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1FyQS3-ALQ-aDQQPduYw6gCZ_n7Qoiak6",
+                  "name": "login.md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "10lOc_bTWu5XjOTTHVfl3qUbNrE3Zs_3l",
+                  "name": "navbar.md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1GaMItpv4ah40fz8YtNUnY6Y2zpeRTOVf",
+                  "name": "textarea.md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1j31hsU8GJVPZaA75o_0Ad9GBnGsXcjKr",
+                  "name": "ReactHooks.md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1PT0e13nQi-EQKjJmXSwYHzbzogySBRHj",
+                  "name": "React -CDN.md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1dDTHqmIXhyx1v8l_BnMsZhvPoLXs9B0G",
+                  "name": "LocalStorage.md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1FlZVstrn3vJlMOxO_oc3nRzYfR6XJnbM",
+                  "name": "I-frames.md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1gqrAp4y_F5aZMaPJS90DMRHehpO6P31r",
+                  "name": "react.md"
+                }
+              ]
+            }
+          },
+          {
+            "name": "NodeJS",
+            "id": "1ivKJ66k1gHago-smqJlV0-MMcLYrEIz4",
+            "inhalt": {
+              "ordner": [],
+              "dateien": [
+                {
+                  "mimeType": "text/markdown",
+                  "id": "11nO7ZX0K_6GfziFmPLzFIc-RwaGzqLOt",
+                  "name": "Update24-26.md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1mi9TpZpAdpNZns4atq_KDOMJ1Y8n72SO",
+                  "name": "Filesystem.md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1RZCgMkGNpl-5vw8oddiZpRu0O66SUu71",
+                  "name": "ZOD.md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1p56gRAgqeC5CbIyOh1nJt_x1hmDB3zQf",
+                  "name": "Multer.md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1IBZCfRuAlwM4SjVIk-cPFCGB-1mqN3s9",
+                  "name": "Input.md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1m_Oenco5LF0AKCGuf_R33dO-EYC46LWO",
+                  "name": "GoogleDoc.md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1mqHnH589zxEKYBwVURXA7FDswGYx21Ya",
+                  "name": "PDF-Node.md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1ieiY0hJaQMsBGi2XNuBAC73XUwsjEhir",
+                  "name": "install.md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1A4oGtLDZ-ZNQDv-3r5-7qpMlMfSFTPIK",
+                  "name": "GoogleDrive.md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1dZbLDPVzFTGrVYjWJsgp1-5I_Rx4SR-t",
+                  "name": "npm.md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1RBj1p1w3DJ1Q9TYlppZSAk4QhdVZU5CK",
+                  "name": "Wikipedia.md"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Javascript",
+            "id": "1tBzeYvtW7k7hNx7ScIIdhuEUXcogFnUW",
+            "inhalt": {
+              "ordner": [],
+              "dateien": [
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1zdoq_tnT59ebyLBo2MUjtiwp8dFZD8s4",
+                  "name": "String-Methoden.md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1AMIdEJocYn6jxFyi7Y-hkPQ4FD30ZQIU",
+                  "name": "OOP-Inspection.md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1GtIZW5M6Fu6sFkO2MbMj_nD8zDThCc7L",
+                  "name": "OOP-create.Object().md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1aS88tKdKuzXswWC-xWhF59XXyZXO5-FM",
+                  "name": "OOP.md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1iTcBXMGW-dAjs_UBmIoznSncztXCCCa8",
+                  "name": "String.md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1W5rIpE5_SQ6J9BlecBIFp2oCtfeIsn6f",
+                  "name": "array.md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1sv5V2FG42qzcO0EkOsgf-gIJlIeEO5yI",
+                  "name": "chartJS.md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1pbh9T3aJtOpkvGPiNx79OwQVw3qlLfdM",
+                  "name": "dom.md"
+                },
+                {
+                  "mimeType": "text/markdown",
+                  "id": "1xmOqeTn_vXryPMmUmyHjzVyKNHvwQZ8U",
+                  "name": "eventlistener.md"
+                }
+              ]
+            }
+          }
+        ],
+        "dateien": [
+          {
+            "mimeType": "text/markdown",
+            "id": "1wJehmc8_Zcl322U7gavd2NetAdF95Q17",
+            "name": "JWT-Token.md"
+          },
+          {
+            "mimeType": "text/markdown",
+            "id": "1PhghbUuZA4CoD9y0VnVszY2bC6GMl_hD",
+            "name": "Informatik.md"
+          }
+        ]
+      }
+    },
+    {
+      "name": ".obsidian",
+      "id": "1OU20yQwJcgbXQtSrzHvROfb1kTZ5OxfN",
+      "inhalt": {
+        "ordner": [
+          {
+            "name": "snippets",
+            "id": "1-JC5ONHeHA7FqESvfDfOrX7ttvT7-QFV",
+            "inhalt": {
+              "ordner": [],
+              "dateien": []
+            }
+          }
+        ],
+        "dateien": []
+      }
+    }
+  ],
+  "dateien": [
+    {
+      "mimeType": "text/markdown",
+      "id": "1SrcufPv1Ndu1pDaBKcIJm8eZF0Whf9GS",
+      "name": "Home.md"
+    }
+  ]
+}

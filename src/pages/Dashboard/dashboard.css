@@ -1,0 +1,42 @@
+.start-container {
+    display: flex;
+    flex-direction: column;
+
+    width: 30%;
+    margin: 1rem auto;
+   border: 1px solid rgba(255,255,255,0.7);
+    border-radius: 5px;
+    
+    /* box-shadow: 0 4px 5px var(--color-primary) */
+
+}
+
+  .start-card {
+      
+        padding: 1rem;
+        width: 100%;       /* Nimmt die volle Breite des start-containers ein */
+        margin: 0.5rem 0;  /* 0 statt auto, damit nichts ungleich zentriert wird */
+    }
+
+  .start-card hr {
+    color:var(--color-primary);
+    margin-top: 2rem;
+    height: 0;              /* keine zusätzliche Höhe */
+    width: 90%;
+    border: none;           /* Standard-Border weg */
+    border-top: 1px solid currentColor;  /* feiner Strich */
+    opacity: 0.3;           /* optional: dezenter */
+}
+
+
+@media (max-width: 480px) {
+
+    .start-container {
+        width: 60%;
+    }
+
+    .start-card {
+
+        font-size: 0.9rem;
+    }
+}

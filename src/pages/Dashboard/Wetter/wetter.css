@@ -1,0 +1,19 @@
+
+.wetter-zeile {
+    display: flex;
+    justify-content: space-between;  /* Label links, Wert rechts */
+    align-items: baseline;            /* gleiche Text-Grundlinie */
+    gap: 1rem;
+    padding: 0.2rem 0;
+}
+
+/* 
+.wetter-label{
+    flex: 1;    
+} */
+
+.wetter-wert {
+    font-variant-numeric: tabular-nums;  /* Zahl steht ruhig */
+    white-space: nowrap;                  /* "12 °C" bricht nicht um */
+    text-align: right;
+}

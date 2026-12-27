@@ -1,0 +1,43 @@
+
+
+.kurs-container.start-card{
+    background-color: var(--color-background);
+   
+}
+
+.kurs-row {
+    display: flex;
+    justify-content: space-between;  /* Name links, Preis rechts */
+    align-items: baseline;            /* gleiche Grundlinie */
+    gap: 1rem;                        /* Mindestabstand, damit nichts klebt */
+    padding: 0.1rem 0;
+    /* border-bottom: 1px solid #e0e0e0; optional: Trennlinie */
+}
+
+.kurs-name {
+    flex: 1;              /* nimmt den verfügbaren Platz links ein */
+    min-width: 0;         /* erlaubt dem Text zu schrumpfen (wichtig!) */
+    overflow-wrap: break-word;   /* lange Namen brechen um statt zu überlaufen */
+}
+
+.kurs-preis {
+    white-space: nowrap;  /* Preis nie umbrechen */
+    font-variant-numeric: tabular-nums; /* Zahlen sauber untereinander */
+    text-align: right;
+}
+
+/* @media (max-width: 480px) {
+  
+
+    .kurs-row {
+        flex-direction: column;  
+        align-items: flex-start;
+        gap: 0.15rem;
+    }
+
+    .kurs-preis {
+        text-align: left;
+        font-weight: 600;        
+        
+    }
+} */

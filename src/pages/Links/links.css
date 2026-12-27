@@ -1,0 +1,113 @@
+
+
+.links-container {
+    margin: 1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+
+.link-card {
+    width: 70%;
+    border: 1px solid white;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    padding: 1rem;
+    
+    /* Sorgt dafür, dass der Inhalt oben bleibt und nicht auseinandergezogen wird */
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start; 
+}
+
+.link-card hr {
+    width: 100%;
+    margin: 1rem 0; /* Fester Abstand oben/unten, damit alle Linien auf einer Höhe sind */
+    border: 0;
+    border-top: 1px solid white; /* Damit die Linie einheitlich aussieht */
+}
+
+.kategorie {
+    padding: 0 0 1rem 0;
+    color: var(--color-primary);
+    text-align: center;
+    margin: 0; /* Verhindert ungewollte Standard-Abstände */
+}
+
+.link-item {
+    padding: 0.5rem 0 0 0;
+}
+
+.link-item a {
+    color: white;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.link-item a:hover {
+    color: var(--color-secondary);
+}
+
+
+.links-header {
+    display: flex;
+    justify-content: center;
+    margin: 1rem 1rem 0.5rem 1rem;
+}
+
+.links-edit-button{
+background-color:var(--color-secondary);
+min-width: 5rem;
+color:white;
+border:none;
+border-radius:5px;
+padding:0.5rem;
+margin:0;
+}
+
+.link-name{
+    display:flex;
+    justify-content: space-between;
+}
+
+.link-name button{
+    font-size: 1rem;
+    color:var(--color-danger);
+    border:none;
+    cursor:pointer;
+    padding: 0 0.5rem;
+}
+
+.link-name button:hover{
+    background-color:var(--color-danger);
+    color:white;
+}
+
+/* Ab hier: Desktop / Grid-Modus */
+@media (min-width: 800px) {
+    .links-header {
+        width: 80%;
+        margin: 1rem auto 0.5rem auto;
+    }
+
+    .links-container {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+        grid-auto-rows: 1fr; /* Alle Reihen gleich hoch (abhängig von der größten Kachel) */
+        gap: 1rem;
+        width: 80%;
+        margin: 1rem auto; /* Zentriert den Container */
+        /* height: 10vh; <-- entfernt, da es die Kacheln quetscht */
+        align-items: stretch; /* Kacheln füllen die Grid-Zellen */
+    }
+
+    .link-card {
+        width: 100%; /* Kachel füllt die Grid-Zelle aus (statt 70%) */
+        height: 100%; /* Kachel füllt die Höhe der Zelle aus */
+        
+        /* Verhindert, dass der Inhalt (Titel, hr, Links) nach unten oder in die Mitte rutscht */
+        justify-content: flex-start; 
+    }
+}

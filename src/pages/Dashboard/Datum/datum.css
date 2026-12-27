@@ -1,0 +1,13 @@
+
+.datum-zeile {
+    display: flex;
+    justify-content: space-between;  /* Datum links, Uhrzeit rechts */
+    align-items: baseline;            /* gleiche Grundlinie */
+    gap: 1rem;
+}
+
+.uhrzeit {
+    font-variant-numeric: tabular-nums;  /* Zahlen stehen ruhig, kein Zappeln */
+    white-space: nowrap;                  /* Uhrzeit nie umbrechen */
+}
+

@@ -1,0 +1,85 @@
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10rem;
+  justify-content: center;
+  padding:1rem;
+ 
+}
+
+nav a,
+nav .nav-dropdown-toggle {
+    padding: 1rem;
+    color: var(--color-white);
+    /* color: var(--color-background); */
+    text-decoration: none;
+    font-size: 1.2rem;
+}
+
+nav .nav-dropdown {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+nav .nav-dropdown-toggle {
+  background: none;
+  border: none;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+nav .nav-submenu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  display: flex;
+  flex-direction: column;
+  min-width: 10rem;
+  background-color: var(--color-background, #1a1a1a);
+  border: 1px solid var(--color-white);
+  border-radius: 0.25rem;
+  z-index: 100;
+}
+
+nav .nav-sublink {
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  white-space: nowrap;
+}
+
+/* Aktiver Link – NavLink setzt die Klasse "active" automatisch */
+nav a.active,
+nav .nav-dropdown-toggle.active {
+    color: var(--color-primary);   /* oder eine andere Akzentfarbe */
+   
+    font-weight: 700;
+}
+
+ hr {
+    height: 1px;
+    width: 80%;
+    margin:auto;
+    color: var(--color-white);
+}
+
+
+/* ---------- Handy ---------- */
+@media (max-width: 480px) {
+  nav {
+    gap: 0.5rem;
+    padding: 0.5rem;
+     flex-wrap:nowrap;
+  }
+
+  nav a,
+  nav .nav-dropdown-toggle {
+    font-size: 1rem;
+    padding: 0.5rem;
+  }
+
+  hr {
+    width: 90%;
+  }
+}

@@ -1,0 +1,28 @@
+
+.titel-zeile {
+    display: flex;
+    justify-content: space-between;  /* Label links, Wert rechts */
+    align-items: baseline;            /* gleiche Text-Grundlinie */
+    gap: 1rem;
+    padding-bottom: 1rem;
+}
+
+.titel-wert {
+    font-variant-numeric: tabular-nums;  /* Zahl steht ruhig */
+    white-space: nowrap;                  /* "12 °C" bricht nicht um */
+    text-align: right;
+}
+
+.ergebnis-zeile {
+    display: flex;
+    justify-content: space-between;  /* Kurzform links, Prozent rechts */
+    align-items: baseline;            /* gleiche Text-Grundlinie */
+    gap: 1rem;
+    padding: 0.1rem 0;
+}
+
+.ergebnis-wert {
+    font-variant-numeric: tabular-nums;  /* Zahlen stehen ruhig untereinander */
+    white-space: nowrap;                  /* "30 %" bricht nicht um */
+    text-align: right;
+}

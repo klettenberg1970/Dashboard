@@ -1,0 +1,126 @@
+
+.linkformular {
+    width: clamp(200px, 80%, 1200px);
+    margin: 1rem auto;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.linkformular h4 {
+    margin-top: 0;
+    margin-bottom: 0.75rem;
+    color: var(--color-secondary);
+}
+
+.radiobuttons {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 10px;
+    background-color: var(--color-secondary);
+    color: white;
+    margin-top: 5px;
+    padding: 10px;
+    border-radius: 4px;
+}
+
+.kategorien {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px;
+    padding: 8px 12px;
+    border-radius: 4px;
+}
+
+.linkformular hr {
+    border: none;
+    border-top: 3px solid var(--color-primary);
+    margin: 20px 0;
+}
+
+.linksname,
+.linkurl {
+    margin-top: 1rem;
+    display: flex;
+    flex-direction: column;
+}
+
+.linkformular label {
+    padding: 5px 0;
+    margin-bottom: 5px;
+    font-weight: 500;
+    color: var(--color-primary);
+}
+
+.radiobuttons label {
+    color: white;
+}
+
+.kategorien label {
+    padding: 0;
+    margin-bottom: 0;
+    cursor: pointer;
+}
+
+.linksname input,
+.linkurl input {
+    width: 100%;
+    padding: 10px 12px;
+    margin-bottom: 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+.linkformular input[type="radio"] {
+    margin: 0 4px 0 0;
+    cursor: pointer;
+}
+
+#neueKategorie {
+    width: 220px;
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+.linkformular .btn {
+    margin-top: 1.25rem;
+    background-color: var(--color-primary);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 0.5rem;
+    cursor: pointer;
+}
+
+@media (max-width: 800px) {
+    .linkformular {
+        width: calc(100% - 2rem);
+        padding: 15px;
+    }
+
+    .radiobuttons {
+        gap: 6px;
+        padding: 8px;
+    }
+
+    .kategorien {
+        padding: 6px 8px;
+    }
+
+    #neueKategorie {
+        width: 100%;
+        margin-top: 4px;
+    }
+
+    .linkformular .btn {
+        width: 100%;
+    }
+}
