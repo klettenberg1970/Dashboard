@@ -19,7 +19,7 @@ export default function App() {
   const [isLoggedIn, setIsLoggedIn] = useState(() => Boolean(sessionStorage.getItem('token')));
 
   return (
-    <BrowserRouter>
+   <BrowserRouter basename={import.meta.env.BASE_URL}>
       {!isLoggedIn ? (
         <Login onLoginSuccess={() => setIsLoggedIn(true)} />
       ) : (
