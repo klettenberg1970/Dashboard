@@ -1,10 +1,29 @@
+
+.obsidian-menu{
+     margin:1rem;
+     display:flex;
+     justify-content: center;
+     align-items: center;
+     gap:1rem;
+}
+
+.obsidian-menu button{
+   background-color:var(--color-secondary);
+min-width: 5rem;
+color:white;
+border:none;
+border-radius:5px;
+padding:0.5rem 1rem;
+}
+
+
 .obsidian-dropdown {
      display: block;
      width: 40%;
      border: none;
      border-radius: 10px;
      outline: none;
-     margin: 1rem auto;
+     
      padding: 0.5rem;
 
 }

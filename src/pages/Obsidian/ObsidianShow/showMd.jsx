@@ -1,13 +1,13 @@
 
 import { useState, useEffect } from 'react';
 import TextToMarkdown from './textToMarkdown.jsx';
-import Erfolgsmeldung from './erfolgsmeldung';
+import Erfolgsmeldung from '../utils/erfolgsmeldung.jsx';
 import './showMd.css';
 
 export default function ShowMd({ mdDatei, mdDateiSichtbar, onClose, onSave, mdId, erfolgsmeldung }) {
 
     const [bearbeiten, setBearbeiten] = useState(false);
-    console.log(mdDatei)
+    
 
     useEffect(() => {
         if (mdDateiSichtbar) {

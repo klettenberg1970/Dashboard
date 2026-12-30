@@ -64,7 +64,8 @@ export default function Links() {
     <>
 
       <div className="links-header">
-        <button className="links-edit-button" onClick={() => setLinksEdit(!linksEdit)}>{linksEdit ? 'Schließen' : 'Bearbeiten'}</button>
+        <button className="links-edit-button"
+         onClick={() => setLinksEdit(!linksEdit)}>{linksEdit ? 'Schließen' : 'Bearbeiten'}</button>
       </div>
 
       {linksEdit && 
